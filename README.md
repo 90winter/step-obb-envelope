@@ -19,7 +19,7 @@ C++17 静态链接精简 OpenCASCADE（OCCT 7.9.3, `/MT`）计算内核 + VB.NET
 
 ## 下载与快速使用
 
-前往 [**Releases 页面**](https://github.com/90winter/step-obb-envelope/releases/latest) 下载 `STP_OBB包络工具_轻量化原生版.zip`（**6.64 MB**），解压后得到两个文件：
+前往 [**Releases 页面**](https://github.com/90winter/step-obb-envelope/releases/latest) 下载 `STP-OBB-Envelope-v1.0.0-win64.zip`（**6.64 MB**），解压后得到两个文件：
 
 - `STP_OBB包络工具.exe`（`0.12 MB`，VB.NET WinForms 界面与 CLI 入口）
 - `ObbCore.dll`（`15.60 MB`，C++17 + 静态精简 OCCT 7.9.3 `/MT` 核心引擎）
