@@ -1,0 +1,34 @@
+# Release artifacts & packaged binaries
+打包程序/
+
+# Build outputs
+native/ui_vb/bin/
+native/ui_vb/obj/
+build/
+out/
+dist/
+
+# Compiled / intermediate artifacts
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.zip
+*.7z
+
+# Visual Studio / IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+Thumbs.db
+.DS_Store
+
+# Keep project assets
+!native/ui_vb/app.ico
+!native/ui_vb/part_lineart.png
+!docs/*.png
